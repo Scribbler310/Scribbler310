@@ -1,4 +1,4 @@
-# Hello, My name is Adithya.
+# Hello, I'm Adithya.
 
 
 Glad to see you here!
