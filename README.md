@@ -1,7 +1,7 @@
-# Hello, folks!👋
+# Hello, My name is Adithya.
 
 
-Glad to see you here 🤩!
+Glad to see you here!
 
 I'm a Graduate Computer Science student at the **University of Texas at Dallas**, specializing in **Intelligent Systems**. My engineering passion lies at the intersection of complex backend architectures and cutting-edge artificial intelligence. I focus heavily on building stateful, multi-agent workflows, scalable Retrieval-Augmented Generation (RAG) pipelines, and intelligent optimization systems that bridge the gap between academic theory and production-grade applications.
 
