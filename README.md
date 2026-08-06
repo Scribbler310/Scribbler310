@@ -42,7 +42,7 @@ My journey started in corporate enterprise development at PwC, where I spent tim
 
 ## 🚀 Highlighted Production Projects
 
-### 🧠 [Socratic RAG: Multi-Agent Adaptive Learning Platform](https://adithyabalaji.art)
+### 🧠 [RAG: Multi-Agent Adaptive Learning Platform](https://adithyabalaji.art)
 *   **Architecture:** Engineered a high-performance FastAPI backend paired with a React frontend to host an interactive learning platform.
 *   **Stateful Workflows:** Built a complex LangGraph state machine with a deterministic 5-level hint progression node that dynamically calibrates response complexity based on real-time tracking of student comprehension.
 *   **Advanced Retrieval:** Integrated a hybrid search routing engine utilizing both dense and sparse vector embeddings over semantically chunked data sources.
